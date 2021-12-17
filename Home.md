@@ -1,4 +1,4 @@
 **INSTALL**
 * you need Spad.Next Complete Edition , Alpha Channel, V 0.9.11.36
 * Copy Altus A321 SteamDeck Virtual Panel.xml in your Profile folder
-* In X PLANE in your profile for the A321 Toliss you have to bind some Key
+* In X PLANE in your profile for the A321 Toliss you have to bind some Keys ( see TOLISS A321 - Keys MAPPED.prf for help)
