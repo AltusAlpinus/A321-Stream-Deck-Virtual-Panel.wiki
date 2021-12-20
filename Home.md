@@ -39,4 +39,9 @@
 > > * just short pressed ,  WIP
 
 ![](https://github.com/AltusAlpinus/A321-Stream-Deck-Virtual-Panel/blob/main/Images/hp_ELEC.PNG)
+
+* ### OVERHEAD EXT LIGHT, ANTI-ICE, APU 
+> > * just short pressed 
+
+![](https://github.com/AltusAlpinus/A321-Stream-Deck-Virtual-Panel/blob/main/Images/hp_LIGHT_ANTI_ICE_APU.PNG)
   
