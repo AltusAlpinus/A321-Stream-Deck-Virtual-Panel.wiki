@@ -35,7 +35,7 @@
 
 ![](https://github.com/AltusAlpinus/A321-Stream-Deck-Virtual-Panel/blob/main/Images/left_forward.PNG)
 
-* ### HOVERHEAD ELEC 
+* ### OVERHEAD ELEC 
 > > * just short pressed ,  WIP
 
 ![](https://github.com/AltusAlpinus/A321-Stream-Deck-Virtual-Panel/blob/main/Images/hp_ELEC.PNG)
