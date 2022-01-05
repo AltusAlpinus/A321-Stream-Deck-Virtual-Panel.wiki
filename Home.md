@@ -35,18 +35,48 @@
 
 ![](https://github.com/AltusAlpinus/A321-Stream-Deck-Virtual-Panel/blob/main/Images/left_forward.PNG)
 
-* ### OVERHEAD ELEC 
-> > * just short pressed ,  WIP
-
-![](https://github.com/AltusAlpinus/A321-Stream-Deck-Virtual-Panel/blob/main/Images/hp_ELEC.PNG)
 
 * ### OVERHEAD EXT LIGHT, ANTI-ICE, APU 
 > > * just short pressed 
 
 ![](https://github.com/AltusAlpinus/A321-Stream-Deck-Virtual-Panel/blob/main/Images/hp_LIGHT_ANTI_ICE_APU.PNG)
 
+
+* ### OVERHEAD AIR COND 
+> > * just short pressed
+> > * Rotate Selectors : **short pressed** Increase Value ; **long pressed** decrease Value ;
+> > * Button with Guard : **long pressed** Toggle Guard ; **short pressed** Toggle Button ;
+
+![](https://github.com/AltusAlpinus/A321-Stream-Deck-Virtual-Panel/blob/main/Images/oh_AIR_COND.PNG)
+
+* ### OVERHEAD ELEC 
+> > * just short pressed
+> > * IDG Button with Guard : **short pressed** Toggle Guard ; **long pressed** Press and Hold the IDG disconnect switch ; 
+
+![](https://github.com/AltusAlpinus/A321-Stream-Deck-Virtual-Panel/blob/main/Images/hp_ELEC.PNG)
+
 * ### OVERHEAD FUEL
 > > * just short pressed 
 
 ![](https://github.com/AltusAlpinus/A321-Stream-Deck-Virtual-Panel/blob/main/Images/hp_FUEL.PNG)
+
+* ### OVERHEAD HYDRAULIC 
+> > * just short pressed 
+> > * Button with Guard : **long pressed** Toggle Guard ; **short pressed** Toggle Button ;
+
+![](https://github.com/AltusAlpinus/A321-Stream-Deck-Virtual-Panel/blob/main/Images/oh_HYD.PNG)
+
+* ### OVERHEAD FIRE 
+> > * just short pressed ,  WIP
+> > * Button with Guard : **long pressed** Toggle Guard ; **short pressed** Toggle Button ;
+> > * the APU red Light is not fonctionnal ( not found yet)
+
+![](https://github.com/AltusAlpinus/A321-Stream-Deck-Virtual-Panel/blob/main/Images/oh_FIRE.PNG)
+
+* ### DOORS 
+> > * just short pressed ,  WIP
+
+![](https://github.com/AltusAlpinus/A321-Stream-Deck-Virtual-Panel/blob/main/Images/control_DOORS.PNG)
+
+
   
