@@ -63,18 +63,21 @@
 * ### OVERHEAD HYDRAULIC 
 > > * just short pressed 
 > > * Button with Guard : **long pressed** Toggle Guard ; **short pressed** Toggle Button ;
+> > * Be careful **External Set Dataref** on this pannel ( Problem with AirbusFBW/HydOHPArray[ ] in Spad.Next
 
 ![](https://github.com/AltusAlpinus/A321-Stream-Deck-Virtual-Panel/blob/main/Images/oh_HYD.PNG)
 
 * ### OVERHEAD FIRE 
 > > * just short pressed ,  WIP
 > > * Button with Guard : **long pressed** Toggle Guard ; **short pressed** Toggle Button ;
-> > * the APU red Light is not fonctionnal ( not found yet)
+> > * the APU red Light is not fonctionnal ( Dataref Not Found yet ...)
 
 ![](https://github.com/AltusAlpinus/A321-Stream-Deck-Virtual-Panel/blob/main/Images/oh_FIRE.PNG)
 
 * ### DOORS 
 > > * just short pressed ,  WIP
+> > * Be careful **External Set Dataref** on this pannel ( Problem with AirbusFBW/PaxDoorModeArray[ ] and AirbusFBW/CargoDoorModeArray[ ]   in Spad.Next
+
 
 ![](https://github.com/AltusAlpinus/A321-Stream-Deck-Virtual-Panel/blob/main/Images/control_DOORS.PNG)
 
